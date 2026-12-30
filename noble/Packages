@@ -1,0 +1,30 @@
+Package: opencia
+Version: 1.0.0
+Architecture: amd64
+Maintainer: hap231 <karura.urc@gmail.com>
+Installed-Size: 1121
+Depends: libopencv-dev (>= 4.6.0), libc6 (>= 2.35), libgcc-s1 (>= 3.0), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-highgui406t64 (>= 4.6.0+dfsg), libopencv-imgcodecs406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libopencv-videoio406t64 (>= 4.6.0+dfsg), libstdc++6 (>= 13.1)
+Filename: ./opencia_1.0.0_amd64.deb
+Size: 402082
+MD5sum: 60966319ed8a46b573c455fd65f9d26e
+SHA1: 0a7a4bebd5846eab8ec884440341b6c2547ebd90
+SHA256: 63c6698a16d56d29b16a1d2c678219b2c04c686f0275318ea137119e5de81d8f
+Section: graphics
+Priority: optional
+Description: Color and shape detection with OpenCV
+
+Package: opencia
+Version: 1.0.0
+Architecture: arm64
+Maintainer: hap231 <karura.urc@gmail.com>
+Installed-Size: 1024
+Depends: libopencv-dev (>= 4.6.0), libc6 (>= 2.35), libgcc-s1 (>= 3.0), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-highgui406t64 (>= 4.6.0+dfsg), libopencv-imgcodecs406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libopencv-videoio406t64 (>= 4.6.0+dfsg), libstdc++6 (>= 13.1)
+Filename: ./opencia_1.0.0_arm64.deb
+Size: 376690
+MD5sum: 780da44bad99cd2f0d856c0b3b99e47d
+SHA1: e2fde07f93ac863eda5ec8750616fc5d0eef2a0a
+SHA256: 888f0344035bd9dabc29b0d20740bf3e6d33ea4b59ff10a0bbe5a45311aff275
+Section: graphics
+Priority: optional
+Description: Color and shape detection with OpenCV
+
